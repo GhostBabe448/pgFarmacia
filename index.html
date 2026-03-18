@@ -3,6 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EcoFarm: Farmàcia ETP Online. La digitalització al servei de la salut i la sostenibilitat. Innovació per a la farmàcia del futur aplicant els principis de l'economia circular.">
+    <meta name="author" content="Manreet, Alexia, Yery i Ignacia">
+    <meta name="keywords" content="farmàcia, online, economia circular, salut, sostenibilitat, EcoFarm, productes ecològics">
     <title>EcoFarm | Farmàcia ETP Online</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
@@ -25,14 +28,31 @@
                     <span class="text-2xl font-bold text-emerald-600">EcoFarm</span>
                     <span class="ml-2 text-sm text-slate-500 hidden md:block italic">Farmàcia ETP Online</span>
                 </div>
-                <div class="hidden md:flex space-x-8">
+                <div class="hidden md:flex items-center space-x-8">
                     <a href="#inici" class="hover:text-emerald-600 font-medium transition">Inici</a>
                     <a href="#economia" class="hover:text-emerald-600 font-medium transition">Economia Circular</a>
                     <a href="#serveis" class="hover:text-emerald-600 font-medium transition">Venda Online</a>
                     <a href="#millores" class="hover:text-emerald-600 font-medium transition">Millores</a>
                     <a href="#educacio" class="hover:text-emerald-600 font-medium transition">Educació</a>
+                    <a href="#contacte" class="bg-emerald-600 text-white px-5 py-2 rounded-full hover:bg-emerald-700 transition">Contacte</a>
                 </div>
-                <button class="bg-emerald-600 text-white px-5 py-2 rounded-full hover:bg-emerald-700 transition">Contacte</button>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-emerald-600 hover:text-emerald-800 focus:outline-none">
+                        <i class="fas fa-bars text-2xl" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 shadow-lg absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-1 sm:px-3 flex flex-col">
+                <a href="#inici" class="hover:bg-emerald-50 hover:text-emerald-600 block px-3 py-3 rounded-md text-base font-medium transition">Inici</a>
+                <a href="#economia" class="hover:bg-emerald-50 hover:text-emerald-600 block px-3 py-3 rounded-md text-base font-medium transition">Economia Circular</a>
+                <a href="#serveis" class="hover:bg-emerald-50 hover:text-emerald-600 block px-3 py-3 rounded-md text-base font-medium transition">Venda Online</a>
+                <a href="#millores" class="hover:bg-emerald-50 hover:text-emerald-600 block px-3 py-3 rounded-md text-base font-medium transition">Millores</a>
+                <a href="#educacio" class="hover:bg-emerald-50 hover:text-emerald-600 block px-3 py-3 rounded-md text-base font-medium transition">Educació</a>
+                <a href="#contacte" class="bg-emerald-600 text-white text-center block px-3 py-3 mt-4 rounded-md text-base font-medium hover:bg-emerald-700 transition">Contacte</a>
             </div>
         </div>
     </nav>
@@ -75,7 +95,7 @@
                     </div>
                 </div>
                 <div class="md:w-1/2 bg-white p-8 rounded-2xl shadow-xl">
-                    <p class="italic text-slate-600 italic">"Aplicada a la farmàcia, significa utilitzar envasos sostenibles i reduir l'ús de materials contaminants."</p>
+                    <p class="italic text-slate-600">"Aplicada a la farmàcia, significa utilitzar envasos sostenibles i reduir l'ús de materials contaminants."</p>
                 </div>
             </div>
         </div>
@@ -86,22 +106,22 @@
             <h2 class="text-3xl font-bold mb-12">Canal de Venda Online</h2>
             <div class="grid md:grid-cols-4 gap-8">
                 <div class="card-hover bg-white p-8 rounded-2xl shadow-md">
-                    <div class="text-emerald-500 text-4xl mb-4"><i class="fas fa-shopping-basket"></i></div>
+                    <div class="text-emerald-500 text-4xl mb-4"><i class="fas fa-shopping-basket" aria-hidden="true"></i></div>
                     <h3 class="font-bold mb-2">Compra Directa</h3>
                     <p class="text-sm text-slate-500">Productes de farmàcia i parafarmàcia a un clic.</p>
                 </div>
                 <div class="card-hover bg-white p-8 rounded-2xl shadow-md">
-                    <div class="text-emerald-500 text-4xl mb-4"><i class="fas fa-info-circle"></i></div>
+                    <div class="text-emerald-500 text-4xl mb-4"><i class="fas fa-info-circle" aria-hidden="true"></i></div>
                     <h3 class="font-bold mb-2">Consultes</h3>
                     <p class="text-sm text-slate-500">Informació de salut professional al teu abast.</p>
                 </div>
                 <div class="card-hover bg-white p-8 rounded-2xl shadow-md">
-                    <div class="text-emerald-500 text-4xl mb-4"><i class="fas fa-heartbeat"></i></div>
+                    <div class="text-emerald-500 text-4xl mb-4"><i class="fas fa-heartbeat" aria-hidden="true"></i></div>
                     <h3 class="font-bold mb-2">Recomanacions</h3>
                     <p class="text-sm text-slate-500">Consells personalitzats segons les teves necessitats.</p>
                 </div>
                 <div class="card-hover bg-white p-8 rounded-2xl shadow-md">
-                    <div class="text-emerald-500 text-4xl mb-4"><i class="fas fa-box"></i></div>
+                    <div class="text-emerald-500 text-4xl mb-4"><i class="fas fa-box" aria-hidden="true"></i></div>
                     <h3 class="font-bold mb-2">Gestió Online</h3>
                     <p class="text-sm text-slate-500">Gestiona les teves comandes amb total comoditat.</p>
                 </div>
@@ -114,7 +134,7 @@
             <h2 class="text-3xl font-bold mb-16 text-center">Propostes de Millora</h2>
             <div class="grid md:grid-cols-3 gap-12">
                 <div>
-                    <h3 class="text-emerald-400 font-bold text-xl mb-6"><i class="fas fa-recycle mr-2"></i> Reducció d'Envasos</h3>
+                    <h3 class="text-emerald-400 font-bold text-xl mb-6"><i class="fas fa-recycle mr-2" aria-hidden="true"></i> Reducció d'Envasos</h3>
                     <ul class="space-y-3 opacity-90">
                         <li>• Envasos biodegradables</li>
                         <li>• Eliminació de plàstics</li>
@@ -123,7 +143,7 @@
                     </ul>
                 </div>
                 <div>
-                    <h3 class="text-emerald-400 font-bold text-xl mb-6"><i class="fas fa-file-invoice mr-2"></i> Zero Paper</h3>
+                    <h3 class="text-emerald-400 font-bold text-xl mb-6"><i class="fas fa-file-invoice mr-2" aria-hidden="true"></i> Zero Paper</h3>
                     <ul class="space-y-3 opacity-90">
                         <li>• Factures electròniques</li>
                         <li>• Tiquets digitals</li>
@@ -132,7 +152,7 @@
                     </ul>
                 </div>
                 <div>
-                    <h3 class="text-emerald-400 font-bold text-xl mb-6"><i class="fas fa-leaf mr-2"></i> Productes Ecològics</h3>
+                    <h3 class="text-emerald-400 font-bold text-xl mb-6"><i class="fas fa-leaf mr-2" aria-hidden="true"></i> Productes Ecològics</h3>
                     <ul class="space-y-3 opacity-90">
                         <li>• Prioritat a marques sostenibles</li>
                         <li>• Cosmètica natural</li>
@@ -151,14 +171,14 @@
                     <h2 class="text-3xl font-bold mb-8">Educació al Client</h2>
                     <div class="space-y-4">
                         <div class="flex items-start">
-                            <div class="bg-emerald-100 p-3 rounded-lg mr-4 text-emerald-600"><i class="fas fa-pills"></i></div>
+                            <div class="bg-emerald-100 p-3 rounded-lg mr-4 text-emerald-600"><i class="fas fa-pills" aria-hidden="true"></i></div>
                             <div>
                                 <h4 class="font-bold">Reciclatge de Medicaments</h4>
                                 <p class="text-slate-600">Guia sobre l'ús correcte del punt SIGRE.</p>
                             </div>
                         </div>
                         <div class="flex items-start">
-                            <div class="bg-emerald-100 p-3 rounded-lg mr-4 text-emerald-600"><i class="fas fa-book-medical"></i></div>
+                            <div class="bg-emerald-100 p-3 rounded-lg mr-4 text-emerald-600"><i class="fas fa-book-medical" aria-hidden="true"></i></div>
                             <div>
                                 <h4 class="font-bold">Salut Sostenible</h4>
                                 <p class="text-slate-600">Consells per a un reciclatge eficient i vida saludable.</p>
@@ -170,10 +190,10 @@
                     <h2 class="text-3xl font-bold mb-8">Distribució Sostenible</h2>
                     <div class="bg-slate-50 p-8 rounded-2xl">
                         <ul class="space-y-4 font-medium">
-                            <li class="flex items-center text-emerald-700"><i class="fas fa-route mr-3"></i> Rutes de repartiment optimitzades</li>
-                            <li class="flex items-center text-emerald-700"><i class="fas fa-shipping-fast mr-3"></i> Entregues agrupades</li>
-                            <li class="flex items-center text-emerald-700"><i class="fas fa-bicycle mr-3"></i> Vehicles elèctrics i bicicletes</li>
-                            <li class="flex items-center text-emerald-700"><i class="fas fa-store mr-3"></i> Recollida a la farmàcia</li>
+                            <li class="flex items-center text-emerald-700"><i class="fas fa-route mr-3" aria-hidden="true"></i> Rutes de repartiment optimitzades</li>
+                            <li class="flex items-center text-emerald-700"><i class="fas fa-shipping-fast mr-3" aria-hidden="true"></i> Entregues agrupades</li>
+                            <li class="flex items-center text-emerald-700"><i class="fas fa-bicycle mr-3" aria-hidden="true"></i> Vehicles elèctrics i bicicletes</li>
+                            <li class="flex items-center text-emerald-700"><i class="fas fa-store mr-3" aria-hidden="true"></i> Recollida a la farmàcia</li>
                         </ul>
                     </div>
                 </div>
@@ -195,12 +215,55 @@
         </div>
     </section>
 
+    <section id="contacte" class="py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-center text-slate-900">Contacta amb nosaltres</h2>
+            <form class="bg-white p-8 rounded-2xl shadow-md">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-slate-700 mb-2">Nom</label>
+                        <input type="text" id="name" class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-emerald-500 focus:border-emerald-500" placeholder="El teu nom">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-slate-700 mb-2">Correu electrònic</label>
+                        <input type="email" id="email" class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-emerald-500 focus:border-emerald-500" placeholder="el.teu@correu.com">
+                    </div>
+                </div>
+                <div class="mb-6">
+                    <label for="message" class="block text-sm font-medium text-slate-700 mb-2">Missatge</label>
+                    <textarea id="message" rows="4" class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-emerald-500 focus:border-emerald-500" placeholder="En què et podem ajudar?"></textarea>
+                </div>
+                <button type="button" class="w-full bg-emerald-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-emerald-700 transition duration-300">
+                    Enviar missatge
+                </button>
+            </form>
+        </div>
+    </section>
+
     <footer class="py-12 bg-slate-900 text-slate-400 text-center">
         <div class="max-w-7xl mx-auto px-4">
             <p class="mb-4">Gràcies per la vostra atenció</p>
-            <p class="text-sm font-bold text-white uppercase tracking-widest">EcoFarm © 2026</p>
+            <p class="text-sm font-bold text-white uppercase tracking-widest">EcoFarm © 2024</p>
         </div>
     </footer>
 
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const btn = document.getElementById('mobile-menu-button');
+            const menu = document.getElementById('mobile-menu');
+
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+
+            // Tancar el menú al fer clic a un enllaç
+            const links = menu.querySelectorAll('a');
+            links.forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                });
+            });
+        });
+    </script>
 </body>
 </html>
