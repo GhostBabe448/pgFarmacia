@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ca" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Coneix l'equip darrere d'EcoFarm: Manreet, Alexia, Yery i Ignacia. Descobreix la nostra visió sobre la farmàcia sostenible.">
+    <title>Sobre Nosaltres | EcoFarm</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .gradient-green { background: linear-gradient(135deg, #10b981 0%, #059669 100%); }
+        .fade-in-section { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; will-change: opacity, visibility; }
+        .fade-in-section.is-visible { opacity: 1; transform: none; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex items-center">
+                        <span class="text-2xl font-bold text-emerald-600">EcoFarm</span>
+                        <span class="ml-2 text-sm text-slate-500 hidden md:block italic">Farmàcia ETP Online</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="hover:text-emerald-600 font-medium transition">Inici</a>
+                    <a href="productes.html" class="hover:text-emerald-600 font-medium transition">Productes Ecològics</a>
+                    <a href="sobre-nosaltres.html" class="text-emerald-600 font-medium transition border-b-2 border-emerald-600 pb-1">Sobre Nosaltres</a>
+                    <a href="index.html#contacte" class="bg-emerald-600 text-white px-5 py-2 rounded-full hover:bg-emerald-700 transition shadow hover:shadow-md">Contacte</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-emerald-600 hover:text-emerald-800 focus:outline-none">
+                        <i class="fas fa-bars text-2xl" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 shadow-lg absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-1 sm:px-3 flex flex-col">
+                <a href="index.html" class="hover:bg-emerald-50 hover:text-emerald-600 block px-3 py-3 rounded-md text-base font-medium transition">Inici</a>
+                <a href="productes.html" class="hover:bg-emerald-50 hover:text-emerald-600 block px-3 py-3 rounded-md text-base font-medium transition">Productes</a>
+                <a href="sobre-nosaltres.html" class="bg-emerald-50 text-emerald-600 block px-3 py-3 rounded-md text-base font-medium transition">Sobre Nosaltres</a>
+                <a href="index.html#contacte" class="bg-emerald-600 text-white text-center block px-3 py-3 mt-4 rounded-md text-base font-medium hover:bg-emerald-700 transition">Contacte</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="pt-32 pb-16 gradient-green text-white text-center">
+        <div class="max-w-4xl mx-auto px-4 fade-in-section">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">El Nostre Equip</h1>
+            <p class="text-xl opacity-90">Les ments joves darrere de la revolució EcoFarm</p>
+        </div>
+    </section>
+
+    <!-- Team Content -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-20 fade-in-section">
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-900 mb-6">La nostra Visió</h2>
+                    <p class="text-lg text-slate-600 leading-relaxed mb-4">
+                        A EcoFarm, creiem fermament que la salut de les persones està directament lligada a la salut del nostre planeta. Com a futurs professionals del sector, estem compromesos a transformar la farmàcia tradicional en un model totalment sostenible.
+                    </p>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        El nostre projecte neix de la necessitat de digitalitzar la farmàcia ETP Xavier i, al mateix temps, aplicar els principis fonamentals de l'economia circular: reduir, reutilitzar i reciclar.
+                    </p>
+                </div>
+                <div class="bg-emerald-50 p-8 rounded-3xl shadow-inner relative overflow-hidden">
+                    <i class="fas fa-leaf text-emerald-100 text-9xl absolute -bottom-10 -right-10 transform -rotate-12" aria-hidden="true"></i>
+                    <h3 class="text-2xl font-bold text-emerald-800 mb-4 relative z-10">Valors Core</h3>
+                    <ul class="space-y-4 relative z-10">
+                        <li class="flex items-center text-emerald-700"><i class="fas fa-check-circle mr-3" aria-hidden="true"></i> Innovació Sostenible</li>
+                        <li class="flex items-center text-emerald-700"><i class="fas fa-check-circle mr-3" aria-hidden="true"></i> Empatia i Cuidat</li>
+                        <li class="flex items-center text-emerald-700"><i class="fas fa-check-circle mr-3" aria-hidden="true"></i> Transparència</li>
+                        <li class="flex items-center text-emerald-700"><i class="fas fa-check-circle mr-3" aria-hidden="true"></i> Zero Residus (Residu Zero)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="text-center mb-16 fade-in-section">
+                <h2 class="text-3xl font-bold text-slate-900">Coneix als Creadors</h2>
+                <div class="w-24 h-1 bg-emerald-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 fade-in-section">
+                <!-- Team Member -->
+                <div class="bg-slate-50 rounded-2xl p-6 text-center hover:-translate-y-2 transition-transform duration-300 hover:shadow-xl group border border-slate-100">
+                    <div class="w-24 h-24 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-full mx-auto mb-4 flex items-center justify-center text-white text-3xl font-bold shadow-lg group-hover:scale-110 transition-transform">M</div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-1">Manreet</h3>
+                    <p class="text-sm text-emerald-600 font-medium mb-3">Estudiant & Desenvolupador</p>
+                    <div class="flex justify-center space-x-3 text-slate-400">
+                        <a href="#" class="hover:text-emerald-500 transition"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <!-- Team Member -->
+                <div class="bg-slate-50 rounded-2xl p-6 text-center hover:-translate-y-2 transition-transform duration-300 hover:shadow-xl group border border-slate-100">
+                    <div class="w-24 h-24 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-full mx-auto mb-4 flex items-center justify-center text-white text-3xl font-bold shadow-lg group-hover:scale-110 transition-transform">A</div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-1">Alexia</h3>
+                    <p class="text-sm text-emerald-600 font-medium mb-3">Estudiant & Desenvolupadora</p>
+                    <div class="flex justify-center space-x-3 text-slate-400">
+                        <a href="#" class="hover:text-emerald-500 transition"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <!-- Team Member -->
+                <div class="bg-slate-50 rounded-2xl p-6 text-center hover:-translate-y-2 transition-transform duration-300 hover:shadow-xl group border border-slate-100">
+                    <div class="w-24 h-24 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-full mx-auto mb-4 flex items-center justify-center text-white text-3xl font-bold shadow-lg group-hover:scale-110 transition-transform">Y</div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-1">Yery</h3>
+                    <p class="text-sm text-emerald-600 font-medium mb-3">Estudiant & Desenvolupadora</p>
+                    <div class="flex justify-center space-x-3 text-slate-400">
+                        <a href="#" class="hover:text-emerald-500 transition"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <!-- Team Member -->
+                <div class="bg-slate-50 rounded-2xl p-6 text-center hover:-translate-y-2 transition-transform duration-300 hover:shadow-xl group border border-slate-100">
+                    <div class="w-24 h-24 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-full mx-auto mb-4 flex items-center justify-center text-white text-3xl font-bold shadow-lg group-hover:scale-110 transition-transform">I</div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-1">Ignacia</h3>
+                    <p class="text-sm text-emerald-600 font-medium mb-3">Estudiant & Desenvolupadora</p>
+                    <div class="flex justify-center space-x-3 text-slate-400">
+                        <a href="#" class="hover:text-emerald-500 transition"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 bg-slate-900 text-slate-400 text-center">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="mb-4">Gràcies per la vostra atenció</p>
+            <p class="text-sm font-bold text-white uppercase tracking-widest">EcoFarm © 2024</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        document.addEventListener('DOMContentLoaded', () => {
+            const btn = document.getElementById('mobile-menu-button');
+            const menu = document.getElementById('mobile-menu');
+            btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+        });
+
+        // Scroll Animations (Intersection Observer)
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.fade-in-section').forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>
